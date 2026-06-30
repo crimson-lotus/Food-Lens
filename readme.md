@@ -1,4 +1,4 @@
-## 📌 Tentang Proyek 🥗 Food Lens
+## 📌 Tentang Projek 🥗 Food Lens
 
 **Food Lens adalah sistem rekomendasi nilai gizi berbasis AI.** 
 User cukup meng-upload foto dari teks yang terdapat pada bungkus makanan atau minuman, lalu sistem akan otomatis mengekstrak, menghitung, dan memberikan skor kesehatan beserta rekomendasi.
@@ -7,11 +7,11 @@ User cukup meng-upload foto dari teks yang terdapat pada bungkus makanan atau mi
 
 Konsumsi makanan bergizi seimbang berperan penting dalam mencegah stunting, kekurangan gizi, serta menurunkan risiko berbagai penyakit dengan memperkuat sistem imun tubuh. Namun, perubahan sistem produksi pangan, urbanisasi yang pesat, dan perubahan gaya hidup telah menggeser pola konsumsi masyarakat ke arah makanan olahan yang tinggi lemak jenuh, gula, dan natrium, serta rendah asupan buah dan sayur. Selain itu, kebutuhan gizi setiap individu berbeda-beda, bergantung pada usia, jenis kelamin, gaya hidup, dan tingkat aktivitas fisik.
 
-## 🎯 Tujuan Proyek
+## 🎯 Tujuan Projek
 
 project ini memanfaatkan sebuah sistem yang memanfaatkan Google Vision API dan Gemini untuk membaca informasi nilai gizi secara otomatis dari label kemasan makanan. Informasi yang diperoleh kemudian diolah untuk menghasilkan *health score* beserta rekomendasi konsumsi yang sederhana dan mudah dipahami, sehingga dapat membantu masyarakat dalam memilih makanan yang lebih sehat.
 
-# AI Cek Skor Gizi Label - PaddleOCR + Gemini 2.5 Flash
+## AI Cek Skor Gizi Label - PaddleOCR + Gemini 2.5 Flash
 
 Notebook Python untuk mengekstrak data gizi dari foto label makanan langsung di Jupyter/Colab. 
 Fitur utama: upload foto via UI, OCR lokal gratis, konversi `% AKG -> gram`, dan scoring berbasis aturan.
