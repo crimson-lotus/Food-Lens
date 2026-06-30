@@ -60,14 +60,14 @@ pip install paddlepaddle paddleocr==2.9.0 google-generativeai python-dotenv ipyw
 3. Klik Create API key > Create API key in new project.
 4. Copy key yang muncul. Formatnya: AIzaSyA...
 
-## 3. Cara Membuat File .env [WAJIB]
+### 3. Cara Membuat File .env [WAJIB]
 
 File .env dipake buat menyimpan API Key biar aman & gak ke-push ke Github.
 1. Di folder project Food-Lens kamu, buat file baru bernama: .env
     Catatan: Nama file harus titik dulu .env, bukan env.txt
 2. Buka file .env pakai VSCode/Notepad. Paste key di dalam file .env
 
-## 4. Struktur Projek
+### 4. Struktur Projek
 ```
 p2-ftds-final-project-ftds-001-rmt-group-001/
 ├── tugasakhir.ipynb  # File utama Notebook
@@ -76,7 +76,7 @@ p2-ftds-final-project-ftds-001-rmt-group-001/
 └── README.md        # File ini
 ```
 
-## 5. Jalankan NotebookBuka Food_Lens.ipynb di Jupyter / VSCode / Colab.
+### 5. Jalankan NotebookBuka Food_Lens.ipynb di Jupyter / VSCode / Colab.
 1. Run semua cell dari atas ke bawah.
 2. Akan muncul tombol Upload. 
 3. Upload foto label gizi kamu.
