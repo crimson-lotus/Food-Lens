@@ -68,11 +68,13 @@ File .env dipake buat menyimpan API Key biar aman & gak ke-push ke Github.
 2. Buka file .env pakai VSCode/Notepad. Paste key di dalam file .env
 
 ## 4. Struktur Projek
-
-Food-Lens/
-├── Food_Lens.ipynb  <- File utama
-├── .env             <- File API Key
-└── README.md
+```
+p2-ftds-final-project-ftds-001-rmt-group-001/
+├── tugasakhir.ipynb  # File utama Notebook
+├── .env             # File berisi API Key.
+├── .gitignore       # Biar .env gak ke-upload.
+└── README.md        # File ini
+```
 
 ## 5. Jalankan NotebookBuka Food_Lens.ipynb di Jupyter / VSCode / Colab.
 1. Run semua cell dari atas ke bawah.
