@@ -79,6 +79,35 @@ Jalankan di terminal atau cell pertama notebook. Download model PaddleOCR sekita
 
 ```bash
 pip install paddlepaddle paddleocr==2.9.0 google-generativeai python-dotenv ipywidgets
+
+### 2. Food Lens membutuhkan API Key Gemini untuk bagian LLM.
+
+1. Buka: https://aistudio.google.com/app/apikey 
+2. Login menggunakan akun Google kamu.
+3. Klik Create API key > Create API key in new project.
+4. Copy key yang muncul. Formatnya: AIzaSyA...
+
+### 3. Cara Membuat File .env [WAJIB]
+
+File .env dipake buat menyimpan API Key biar aman & gak ke-push ke Github.
+1. Di folder project Food-Lens kamu, buat file baru bernama: .env
+    Catatan: Nama file harus titik dulu .env, bukan env.txt
+2. Buka file .env pakai VSCode/Notepad. Paste key di dalam file .env
+
+### 4. Struktur Projek
+```
+p2-ftds-final-project-ftds-001-rmt-group-001/
+├── deployment 
+    └── src/                       
+       └── streamlit_app.py
+    ├── .gitatributes
+    ├── Dockerfile
+    ├── README.md 
+    └── requirements.txt
+├── .env          
+├── .gitignore                  
+├── README.md 
+└── tugasakhir.ipynb
 ```
 
 ### 2. Buat API Key Gemini
