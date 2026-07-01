@@ -10,7 +10,8 @@
 
 Konsumsi makanan bergizi seimbang berperan penting dalam mencegah stunting, kekurangan gizi, serta menurunkan risiko berbagai penyakit dengan memperkuat sistem imun tubuh. Namun, perubahan sistem produksi pangan, urbanisasi yang pesat, dan perubahan gaya hidup telah menggeser pola konsumsi masyarakat ke arah makanan olahan yang tinggi lemak jenuh, gula, dan natrium, serta rendah asupan buah dan sayur.
 
-Di era digital, informasi nilai gizi pada kemasan makanan telah tersedia secara lengkap, tetapi masih banyak konsumen yang kesulitan menginterpretasikannya dengan cepat dan benar. Project ini hadir sebagai solusi praktis yang membantu masyarakat memilih produk pangan yang lebih sesuai dengan kebutuhan gizi dan gaya hidup sehat.
+Project ini dibuat karena banyak konsumen khususnya Gen-Z di tahun 2026 ini yang mulai berolahraga berdasarkan trend sekarang (Jogging, Gym, Pilates, dll) yang mengalami kesulitan dalam memahami informasi nutrisi yang terdapat pada kemasan makanan. Akibatnya, konsumen sering memilih produk dengan kandungan gula, sodium, atau lemak yang tinggi tanpa menyadari dampaknya terhadap kesehatan.
+Meningkatnya konsumsi makanan ultra-processed dan tingginya prevalensi obesitas, diabetes, serta penyakit kardiovaskular menunjukkan pentingnya akses informasi nutrisi yang mudah dipahami oleh masyarakat.
 
 ---
 
