@@ -1,5 +1,6 @@
 import os
-os.environ["SSL_CERT_FILE"] = r"C:\Users\core i7\anaconda3\envs\tf210\Lib\site-packages\certifi\cacert.pem" #ganti sesuai lokasi certifi di komputer kamu
+import certifi
+os.environ.setdefault("SSL_CERT_FILE", certifi.where())  # otomatis, tidak hardcode path lokal
 import json
 import re
 import streamlit as st
@@ -23,7 +24,7 @@ ALG: Dict[str, int] = {
     "protein" : 60,
     "serat" : 30,
 }
-# ================================================================
+#--------------------------------------------------------------------
 
 @st.cache_resource
 def load_models():
