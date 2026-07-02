@@ -48,9 +48,9 @@ Output: Health Score / Status / Reason / Recommendation
 
 - **Upload interaktif** menggunakan `ipywidgets.FileUpload`, tidak perlu mengambil path file manual.
 - **OCR lokal gratis** menggunakan PaddleOCR, tanpa API key dan tanpa limit request.
-- **LLM hanya untuk parsing** — Gemini digunakan untuk mengubah teks OCR menjadi JSON terstruktur. LLM tidak menghitung skor.
+- **LLM hanya untuk parsing** - Gemini digunakan untuk mengubah teks OCR menjadi JSON terstruktur. LLM tidak menghitung skor.
 - **Health Score transparan** berbasis rule-based %AKG sesuai PerBPOM No. 26 Tahun 2021 dan Permenkes No. 30 Tahun 2013 (G4G1L5).
-- **Penjelasan AI** — Gemini menghasilkan narasi Reason dan Recommendation dalam Bahasa Indonesia.
+- **Penjelasan AI** - Gemini menghasilkan narasi Reason dan Recommendation dalam Bahasa Indonesia.
 
 ---
 
@@ -132,10 +132,10 @@ p2-ftds-final-project-ftds-001-rmt-group-001/
 
 ## Referensi
 
-- Peraturan BPOM No. 26 Tahun 2021 tentang Informasi Nilai Gizi pada Label Pangan Olahan — [https://tabel-gizi.pom.go.id](https://tabel-gizi.pom.go.id/regulasi/1_PerBPOM_Nomor_26_Tahun_2021_tentang_Informasi_Nilai_Gizi_pada_Label_Pangan_Olahan.pdf)
+- Peraturan BPOM No. 26 Tahun 2021 tentang Informasi Nilai Gizi pada Label Pangan Olahan - [https://tabel-gizi.pom.go.id](https://tabel-gizi.pom.go.id/regulasi/1_PerBPOM_Nomor_26_Tahun_2021_tentang_Informasi_Nilai_Gizi_pada_Label_Pangan_Olahan.pdf)
 - Permenkes No. 30 Tahun 2013 tentang Pencantuman Informasi Kandungan Gula, Garam, dan Lemak (G4G1L5)
 - Permenkes No. 28 Tahun 2019 tentang Angka Kecukupan Gizi (AKG)
-- WHO Guideline: Sugars intake for adults and children — [https://www.who.int/news-room/fact-sheets/detail/healthy-diet](https://www.who.int/news-room/fact-sheets/detail/healthy-diet)
+- WHO Guideline: Sugars intake for adults and children - [https://www.who.int/news-room/fact-sheets/detail/healthy-diet](https://www.who.int/news-room/fact-sheets/detail/healthy-diet)
 
 ---
 
