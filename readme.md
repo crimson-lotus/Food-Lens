@@ -97,7 +97,7 @@ pip install paddlepaddle paddleocr==2.9.0 google-generativeai python-dotenv ipyw
 1. Buka [https://aistudio.google.com/app/apikey](https://aistudio.google.com/app/apikey)
 2. Login menggunakan akun Google.
 3. Klik **Create API key** > **Create API key in new project**.
-4. Copy key yang muncul. Formatnya: `AIzaSyA...`
+4. Copy key yang muncul. Formatnya: `AIza...`
 
 ### 3. Buat File `.env`
 
