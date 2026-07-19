@@ -143,7 +143,7 @@ p2-ftds-final-project-ftds-001-rmt-group-001/
 
 | Nama | GitHub |
 |---|---|
-| Mochamad Firdaus | [github.com/Arch-Azel](https://github.com/Arch-Azel) |
+| Mochamad Firdaus | [github.com/crimson-lotus](https://github.com/crimson-lotus) |
 | Ramadani A. M. Taufik | [github.com/RamdaniTaufik88](https://github.com/RamdaniTaufik88) |
 
 Batch: FTDS 055 — Group 01
